@@ -1,5 +1,13 @@
 # EvoMemState: Evolving Memory State for Personal Agents
 
+<div align="center">
+  <a href="https://arxiv.org/abs/2611.03743"><img src="https://img.shields.io/badge/Paper-arXiv-red?logo=arxiv&style=flat-square" alt="arXiv"></a>
+  <a href="https://huggingface.co/papers/2611.03743"><img src="https://img.shields.io/badge/Paper-Hugging%20Face-FFD21E?logo=huggingface&style=flat-square" alt="Hugging Face Paper"></a>
+  <a href="https://huggingface.co/tangyunbo/EvoMemState-Qwen3-4B-Instruct-2507"><img src="https://img.shields.io/badge/Model-Hugging%20Face-FFD21E?logo=huggingface&style=flat-square" alt="Hugging Face Model"></a>
+  <a href="https://github.com/XMUDeepLIT/EvoMemState"><img src="https://img.shields.io/github/stars/XMUDeepLIT/EvoMemState?style=flat-square" alt="GitHub Stars"></a>
+  <a href="https://github.com/XMUDeepLIT/EvoMemState/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License"></a>
+</div>
+
 ## 💡 Overview
 
 Personal agents need to remember what a user said, track how that information changes, and decide how it should affect the current request. **EvoMemState** stores Persistent Facts in an evolving memory ontology. Retrieval produces a request-specific Relational State, and a policy generates a Reasoning State to guide a frozen response model.
