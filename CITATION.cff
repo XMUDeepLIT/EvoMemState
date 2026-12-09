@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this repository or paper in your research, please cite it as below."
+title: "EvoMemState: Evolving Memory State for Personal Agents"
+type: software
+authors:
+  - given-names: "Zhishang"
+    family-names: "Xiang"
+  - given-names: "Yunbo"
+    family-names: "Tang"
+  - given-names: "Zhongqiao"
+    family-names: "Liu"
+  - given-names: "Junkai"
+    family-names: "Chen"
+  - given-names: "Zerui"
+    family-names: "Chen"
+  - given-names: "Qingguo"
+    family-names: "Hu"
+  - given-names: "Yuxuan"
+    family-names: "Zhang"
+  - given-names: "William"
+    family-names: "Grant"
+  - given-names: "Qinggang"
+    family-names: "Zhang"
+  - given-names: "Jinsong"
+    family-names: "Su"
+license: MIT
+repository-code: "https://github.com/XMUDeepLIT/EvoMemState"
+url: "https://arxiv.org/abs/2611.03743"
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2611.03743"
+    description: "arXiv preprint"
+preferred-citation:
+  type: article
+  title: "EvoMemState: Evolving Memory State for Personal Agents"
+  authors:
+    - given-names: "Zhishang"
+      family-names: "Xiang"
+    - given-names: "Yunbo"
+      family-names: "Tang"
+    - given-names: "Zhongqiao"
+      family-names: "Liu"
+    - given-names: "Junkai"
+      family-names: "Chen"
+    - given-names: "Zerui"
+      family-names: "Chen"
+    - given-names: "Qingguo"
+      family-names: "Hu"
+    - given-names: "Yuxuan"
+      family-names: "Zhang"
+    - given-names: "William"
+      family-names: "Grant"
+    - given-names: "Qinggang"
+      family-names: "Zhang"
+    - given-names: "Jinsong"
+      family-names: "Su"
+  year: 2026
+  date-released: "2026-11-02"
+  url: "https://arxiv.org/abs/2611.03743"
+  identifiers:
+    - type: url
+      value: "https://arxiv.org/abs/2611.03743"
+      description: "arXiv preprint"
