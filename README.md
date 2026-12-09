@@ -17,7 +17,7 @@ Personal agents need to remember what a user said, track how that information ch
 3. **State-Aware Reasoning** combines the Relational State and generated Reasoning State to produce the final response.
 
 <p align="center">
-  <img width="100%" alt="EvoMemState framework: memory state induction, policy training, and state-aware reasoning" src="assets/evomemstate_framework.png" />
+  <img width="100%" alt="EvoMemState framework: memory state induction, policy training, and state-aware reasoning" src="https://raw.githubusercontent.com/XMUDeepLIT/EvoMemState/main/assets/evomemstate_framework.png" />
 </p>
 
 The figure shows the full method from the manuscript, including policy training. This repository includes inference, GRPO policy training and the slime backend. Training data and model checkpoints are supplied separately.
