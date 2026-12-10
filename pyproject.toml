@@ -1,13 +1,45 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "evomemstate"
 version = "0.1.0"
 description = "Ontology memory with retrieved Relational States and generated Reasoning States"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.9"
+authors = [
+  { name = "EvoMemState Authors (XMUDeepLIT & Collaborators)" },
+]
+keywords = [
+  "ai-agents",
+  "personal-agents",
+  "agent-memory",
+  "memory-state",
+  "ontology",
+  "reinforcement-learning",
+  "llm",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 dependencies = ["openai>=1.30.0,<3", "aiohttp>=3.9,<4", "requests>=2.28,<3"]
+
+[project.urls]
+Homepage = "https://github.com/XMUDeepLIT/EvoMemState"
+Repository = "https://github.com/XMUDeepLIT/EvoMemState"
+Paper = "https://arxiv.org/abs/2611.03743"
+Model = "https://huggingface.co/tangyunbo/EvoMemState-Qwen3-4B-Instruct-2507"
+Issues = "https://github.com/XMUDeepLIT/EvoMemState/issues"
 
 [project.scripts]
 evomemstate = "evomemstate.cli:main"

@@ -17,7 +17,7 @@ Personal agents need to remember what a user said, track how that information ch
 3. **State-Aware Reasoning** combines the Relational State and generated Reasoning State to produce the final response.
 
 <p align="center">
-  <img width="100%" alt="EvoMemState framework: memory state induction, policy training, and state-aware reasoning" src="assets/evomemstate_framework.png" />
+  <img width="100%" alt="EvoMemState framework: memory state induction, policy training, and state-aware reasoning" src="https://raw.githubusercontent.com/XMUDeepLIT/EvoMemState/main/assets/evomemstate_framework.png" />
 </p>
 
 The figure shows the full method from the manuscript, including policy training. This repository includes inference, GRPO policy training and the slime backend. Training data and model checkpoints are supplied separately.
@@ -186,7 +186,18 @@ pip install -e .
 pip install -r datasets/MemSyco-Bench/requirements.txt
 ```
 
-Place MemSyco-Bench at `datasets/MemSyco-Bench` first. Copy `.env.example` to `.env` and fill `MEMORY_*`, `REASONING_STATE_*`, `GEN_B_*`, and `JUDGE_*` with your model names, endpoints, and keys. Keep credentials in `.env`.
+Place [MemSyco-Bench](https://github.com/XMUDeepLIT/MemSyco-Bench) at `datasets/MemSyco-Bench` first. Copy `.env.example` to `.env` and fill `MEMORY_*`, `REASONING_STATE_*`, `GEN_B_*`, and `JUDGE_*` with your model names, endpoints, and keys. Keep credentials in `.env`.
+
+Check the installed command entry points with `evomemstate --help` and `evomemstate-bench --help`.
+
+To preview benchmark sample selection, supply local copies of MemSyco-Bench and [PersonaMem-v1](https://huggingface.co/datasets/bowen-upenn/PersonaMem-v1). This command writes `outputs/selection/selection_manifest.json` without calling a model endpoint.
+
+```bash
+evomemstate-bench --prepare-only \
+  --memsyco-root datasets/MemSyco-Bench \
+  --personamem-root data/PersonaMem-v1 \
+  --output-dir outputs/selection
+```
 
 ### 2. Build memory graphs
 
